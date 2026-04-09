@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container" id="mainCard">
+
+        <div class="left">
+          <h1>Stay updated!</h1>
+          <p>Join 60,000+ product managers receiving monthly updates on:</p>
+      
+          <div class="list">
+            <p>✔ Product discovery and building what matters</p>
+            <p>✔ Measuring to ensure updates are a success</p>
+            <p>✔ And much more!</p>
+          </div>
+      
+          <label>Email address</label>
+          <span class="error-text" id="error">Valid email required</span>
+      
+          <input type="text" id="email" placeholder="email@company.com">
+      
+          <button onclick="subscribe()">Subscribe to monthly newsletter</button>
+        </div>
+      
+        <div class="right">
+          <img src="https://assets.codepen.io/6060109/illustration-sign-up-desktop.svg">
+        </div>
+      
+      </div>
+      
+
+      <div class="success" id="successCard">
+        <img src="https://assets.codepen.io/6060109/icon-success.svg" width="40">
+        <h2>Thanks for subscribing!</h2>
+        <p id="finalText"></p>
+        <button onclick="dismiss()">Dismiss message</button>
+      </div>
+   
+   
+   
+    <script src="./inde.js"></script>
+</body>
+</html>
